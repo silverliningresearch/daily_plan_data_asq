@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2025-01-09",
         "quota_id": "AA-MEX",
         "Number of interviews": 6,
-        "download_time": "30-11-2026 21:12:10"
+        "download_time": "30-11-2026 22:25:30"
     },
     {
         "InterviewDate": "2025-01-09",
@@ -12023,12 +12023,12 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "AA-IAH",
-        "Number of interviews": 5
+        "Number of interviews": 8
     },
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "AA-MSY",
-        "Number of interviews": 2
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-11-24",
@@ -12043,7 +12043,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "AS-BOI",
-        "Number of interviews": 1
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "2026-11-24",
@@ -12073,7 +12073,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "DL-SLC",
-        "Number of interviews": 10
+        "Number of interviews": 11
     },
     {
         "InterviewDate": "2026-11-24",
@@ -12093,7 +12093,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "UA-DEN",
-        "Number of interviews": 9
+        "Number of interviews": 10
     },
     {
         "InterviewDate": "2026-11-24",
@@ -12123,7 +12123,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-11-24",
         "quota_id": "WN-IND",
-        "Number of interviews": 6
+        "Number of interviews": 7
     },
     {
         "InterviewDate": "2026-11-24",
@@ -12154,5 +12154,20 @@ let interview_statistics_asq = `[
         "InterviewDate": "2026-11-29",
         "quota_id": "WN-BOI",
         "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "WN-OKC",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "WN-ONT",
+        "Number of interviews": 4
+    },
+    {
+        "InterviewDate": "2026-11-29",
+        "quota_id": "WN-SAN",
+        "Number of interviews": 5
     }
 ] `;
