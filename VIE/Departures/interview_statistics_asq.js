@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2024-07-02",
         "quota_id": "KL-AMS",
         "Number of interviews": 8,
-        "download_time": "04-12-2026 23:02:25"
+        "download_time": "05-12-2026 00:19:02"
     },
     {
         "InterviewDate": "2024-07-04",
