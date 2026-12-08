@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "E",
         "Gate": "D06",
-        "download_time": "08-12-2026 19:41:16"
+        "download_time": "08-12-2026 20:55:44"
     },
     {
         "aodbUniqueId": "20261208761532",
@@ -648,7 +648,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K10"
+        "Gate": "K04"
     },
     {
         "aodbUniqueId": "20261208761805",
@@ -689,6 +689,26 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "E",
         "Gate": "D15"
+    },
+    {
+        "aodbUniqueId": "20261208762042",
+        "Date": "08-12-2026",
+        "Flight": "LH 1815",
+        "Dest": "BCN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K19"
+    },
+    {
+        "aodbUniqueId": "20261208761991",
+        "Date": "08-12-2026",
+        "Flight": "EW 7174",
+        "Dest": "HAM",
+        "AirlineCode": "EW",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G04"
     },
     {
         "aodbUniqueId": "20261208761586",
@@ -861,6 +881,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G34"
     },
     {
+        "aodbUniqueId": "20261208761731",
+        "Date": "08-12-2026",
+        "Flight": "LH 2455",
+        "Dest": "OSL",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K22"
+    },
+    {
         "aodbUniqueId": "20261208761633",
         "Date": "08-12-2026",
         "Flight": "LH 1783",
@@ -931,6 +961,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G16"
     },
     {
+        "aodbUniqueId": "20261208761690",
+        "Date": "08-12-2026",
+        "Flight": "4Y 625",
+        "Dest": "LYS",
+        "AirlineCode": "4Y",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K10"
+    },
+    {
         "aodbUniqueId": "20261208761998",
         "Date": "08-12-2026",
         "Flight": "IB 1315",
@@ -949,6 +989,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
+    },
+    {
+        "aodbUniqueId": "20261208761641",
+        "Date": "08-12-2026",
+        "Flight": "EZY8641",
+        "Dest": "LGW",
+        "AirlineCode": "EZ",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "A40"
     },
     {
         "aodbUniqueId": "20261208761857",
@@ -988,7 +1038,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G44"
+        "Gate": "G46"
     },
     {
         "aodbUniqueId": "20261208761577",
@@ -1088,7 +1138,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G20"
+        "Gate": "G48"
     },
     {
         "aodbUniqueId": "20261208761591",
@@ -1188,7 +1238,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K21"
+        "Gate": "K07"
     },
     {
         "aodbUniqueId": "20261208761593",
@@ -1206,16 +1256,6 @@ let MUC_Gate_Info_arr = `[
         "Flight": "LH 2367",
         "Dest": "ZRH",
         "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "T2S"
-    },
-    {
-        "aodbUniqueId": "20261208761690",
-        "Date": "08-12-2026",
-        "Flight": "4Y 625",
-        "Dest": "LYS",
-        "AirlineCode": "4Y",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
@@ -1438,7 +1478,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K08"
+        "Gate": "K27"
     },
     {
         "aodbUniqueId": "20261208761969",
@@ -1468,7 +1508,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "SN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K19"
+        "Gate": "K12"
     },
     {
         "aodbUniqueId": "20261208761972",
@@ -1638,7 +1678,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K01"
+        "Gate": "G20"
     },
     {
         "aodbUniqueId": "20261208762205",
@@ -1701,16 +1741,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K22"
     },
     {
-        "aodbUniqueId": "20261208761731",
-        "Date": "08-12-2026",
-        "Flight": "LH 2455",
-        "Dest": "OSL",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "K03"
-    },
-    {
         "aodbUniqueId": "20261208761732",
         "Date": "08-12-2026",
         "Flight": "TK 1633",
@@ -1771,16 +1801,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "M07"
     },
     {
-        "aodbUniqueId": "20261208761991",
-        "Date": "08-12-2026",
-        "Flight": "EW 7174",
-        "Dest": "HAM",
-        "AirlineCode": "EW",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "G04"
-    },
-    {
         "aodbUniqueId": "20261208761993",
         "Date": "08-12-2026",
         "Flight": "EZY8637",
@@ -1838,7 +1858,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K07"
+        "Gate": "K08"
     },
     {
         "aodbUniqueId": "20261208762221",
@@ -1878,7 +1898,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K12"
+        "Gate": "K25"
     },
     {
         "aodbUniqueId": "20261208761746",
@@ -2248,7 +2268,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "H20"
+        "Gate": "H34"
     },
     {
         "aodbUniqueId": "20261208762101",
@@ -2508,7 +2528,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K18"
+        "Gate": "K14"
     },
     {
         "aodbUniqueId": "20261208762039",
@@ -2621,16 +2641,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K27"
     },
     {
-        "aodbUniqueId": "20261208761641",
-        "Date": "08-12-2026",
-        "Flight": "EZY8641",
-        "Dest": "LGW",
-        "AirlineCode": "EZ",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "A40"
-    },
-    {
         "aodbUniqueId": "20261208761642",
         "Date": "08-12-2026",
         "Flight": "EN 1933",
@@ -2739,16 +2749,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "E",
         "Gate": ""
-    },
-    {
-        "aodbUniqueId": "20261208762042",
-        "Date": "08-12-2026",
-        "Flight": "LH 1815",
-        "Dest": "BCN",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "K10"
     },
     {
         "aodbUniqueId": "20261208762047",
@@ -3048,7 +3048,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "G34"
     },
     {
         "aodbUniqueId": "20261208761813",
@@ -3168,7 +3168,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261208761920",
@@ -3208,7 +3208,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K14"
+        "Gate": "K18"
     },
     {
         "aodbUniqueId": "20261208761571",
@@ -3321,16 +3321,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "M11"
     },
     {
-        "aodbUniqueId": "20261208761931",
-        "Date": "08-12-2026",
-        "Flight": "VL 2505",
-        "Dest": "MAN",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "L06"
-    },
-    {
         "aodbUniqueId": "20261208761932",
         "Date": "08-12-2026",
         "Flight": "LH 1753",
@@ -3389,6 +3379,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K04"
+    },
+    {
+        "aodbUniqueId": "20261208761931",
+        "Date": "08-12-2026",
+        "Flight": "VL 2505",
+        "Dest": "MAN",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "L06"
     }
 ]    
 
