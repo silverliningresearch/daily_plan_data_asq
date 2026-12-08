@@ -4,7 +4,7 @@ let completed_by_interviewer_arr = `[
         "Interview_Date": "2026-10-07",
         "completed_interviews": 3,
         "Surveys": "ASQ Arrivals",
-        "download_time": "08-12-2026 10:29:11"
+        "download_time": "08-12-2026 11:45:52"
     },
     {
         "InterviewerID": "bfaure",
@@ -166,6 +166,12 @@ let completed_by_interviewer_arr = `[
         "InterviewerID": "nmessan",
         "Interview_Date": "2026-12-06",
         "completed_interviews": 8,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-12-08",
+        "completed_interviews": 1,
         "Surveys": "ASQ Arrivals"
     }
 ] `;
