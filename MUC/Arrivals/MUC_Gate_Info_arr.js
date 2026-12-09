@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K19",
-        "download_time": "09-12-2026 21:17:44"
+        "download_time": "09-12-2026 22:30:15"
     },
     {
         "aodbUniqueId": "20261209767245",
@@ -2908,7 +2908,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261209767374",
