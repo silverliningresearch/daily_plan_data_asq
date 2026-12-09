@@ -1,38 +1,32 @@
 let completed_by_interviewer_arr = `[
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-07",
+        "Interview_Date": "2-07-20-6-",
         "completed_interviews": 3,
         "Surveys": "ASQ Arrivals",
-        "download_time": "09-12-2026 03:23:45"
+        "download_time": "09-12-2026 03:31:09"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-09",
+        "Interview_Date": "2-09-20-6-",
         "completed_interviews": 8,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-10",
-        "completed_interviews": 11,
+        "Interview_Date": "2-12-20-6-",
+        "completed_interviews": 16,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-12",
-        "completed_interviews": 5,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
-        "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-21",
+        "Interview_Date": "2-21-20-6-",
         "completed_interviews": 4,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-10-25",
+        "Interview_Date": "2-25-20-6-",
         "completed_interviews": 7,
         "Surveys": "ASQ Arrivals"
     },
@@ -68,19 +62,19 @@ let completed_by_interviewer_arr = `[
     },
     {
         "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-10-11",
+        "Interview_Date": "2-11-20-6-",
         "completed_interviews": 3,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-10-14",
+        "Interview_Date": "2-14-20-6-",
         "completed_interviews": 9,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-10-28",
+        "Interview_Date": "2-28-20-6-",
         "completed_interviews": 10,
         "Surveys": "ASQ Arrivals"
     },
@@ -98,19 +92,19 @@ let completed_by_interviewer_arr = `[
     },
     {
         "InterviewerID": "meumont",
-        "Interview_Date": "2026-10-10",
+        "Interview_Date": "2-12-20-6-",
         "completed_interviews": 3,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "meumont",
-        "Interview_Date": "2026-10-16",
+        "Interview_Date": "2-16-20-6-",
         "completed_interviews": 4,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "meumont",
-        "Interview_Date": "2026-10-18",
+        "Interview_Date": "2-18-20-6-",
         "completed_interviews": 11,
         "Surveys": "ASQ Arrivals"
     },
@@ -134,37 +128,37 @@ let completed_by_interviewer_arr = `[
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-08",
+        "Interview_Date": "2-08-20-6-",
         "completed_interviews": 11,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-09",
+        "Interview_Date": "2-09-20-6-",
         "completed_interviews": 5,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-12",
+        "Interview_Date": "2-12-20-6-",
         "completed_interviews": 12,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-13",
+        "Interview_Date": "2-13-20-6-",
         "completed_interviews": 3,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-17",
+        "Interview_Date": "2-17-20-6-",
         "completed_interviews": 9,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-10-18",
+        "Interview_Date": "2-18-20-6-",
         "completed_interviews": 6,
         "Surveys": "ASQ Arrivals"
     },
