@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2025-01-09",
         "quota_id": "AA-MEX",
         "Number of interviews": 6,
-        "download_time": "11-12-2026 15:46:13"
+        "download_time": "11-12-2026 16:59:55"
     },
     {
         "InterviewDate": "2025-01-09",
@@ -12178,52 +12178,52 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "AA-BUR",
-        "Number of interviews": 1
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "AA-CLD",
-        "Number of interviews": 4
+        "Number of interviews": 5
     },
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "AA-DFW",
-        "Number of interviews": 5
+        "Number of interviews": 11
     },
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "AA-ELP",
-        "Number of interviews": 5
-    },
-    {
-        "InterviewDate": "2026-12-10",
-        "quota_id": "AA-MCI",
-        "Number of interviews": 1
-    },
-    {
-        "InterviewDate": "2026-12-10",
-        "quota_id": "AA-MSP",
-        "Number of interviews": 3
-    },
-    {
-        "InterviewDate": "2026-12-10",
-        "quota_id": "AA-ORD",
-        "Number of interviews": 3
-    },
-    {
-        "InterviewDate": "2026-12-10",
-        "quota_id": "AA-PSP",
         "Number of interviews": 6
     },
     {
         "InterviewDate": "2026-12-10",
+        "quota_id": "AA-MCI",
+        "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "AA-MSP",
+        "Number of interviews": 5
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "AA-ORD",
+        "Number of interviews": 8
+    },
+    {
+        "InterviewDate": "2026-12-10",
+        "quota_id": "AA-PSP",
+        "Number of interviews": 7
+    },
+    {
+        "InterviewDate": "2026-12-10",
         "quota_id": "AA-SFO",
-        "Number of interviews": 4
+        "Number of interviews": 10
     },
     {
         "InterviewDate": "2026-12-10",
         "quota_id": "AA-TUS",
-        "Number of interviews": 8
+        "Number of interviews": 9
     },
     {
         "InterviewDate": "2026-12-10",
