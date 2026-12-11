@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "01/01/2025",
         "quota_id": "EY-JED",
         "Number of interviews": 1,
-        "download_time": "11-12-2026 19:33:56"
+        "download_time": "11-12-2026 20:53:48"
     },
     {
         "InterviewDate": "01/01/2025",
@@ -4902,6 +4902,16 @@ let interview_statistics_asq = `[
     },
     {
         "InterviewDate": "11/12/2026",
+        "quota_id": "DE-BER",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "11/12/2026",
+        "quota_id": "EY-CDG",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "11/12/2026",
         "quota_id": "EY-COK",
         "Number of interviews": 1
     },
@@ -4912,8 +4922,28 @@ let interview_statistics_asq = `[
     },
     {
         "InterviewDate": "11/12/2026",
+        "quota_id": "EY-DOH",
+        "Number of interviews": 2
+    },
+    {
+        "InterviewDate": "11/12/2026",
+        "quota_id": "EY-JED",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "11/12/2026",
         "quota_id": "EY-JFK",
         "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "11/12/2026",
+        "quota_id": "EY-LUX",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "11/12/2026",
+        "quota_id": "EY-MAD",
+        "Number of interviews": 2
     },
     {
         "InterviewDate": "11/12/2026",
