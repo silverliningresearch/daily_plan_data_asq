@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K06",
-        "download_time": "12-12-2026 18:54:19"
+        "download_time": "12-12-2026 20:07:34"
     },
     {
         "aodbUniqueId": "20261212788568",
@@ -31,21 +31,21 @@ let MUC_Gate_Info_arr = `[
         "Gate": ""
     },
     {
-        "aodbUniqueId": "20261212788267",
-        "Date": "12-12-2026",
-        "Flight": "SQ 328",
-        "Dest": "SIN",
-        "AirlineCode": "SQ",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "H38"
-    },
-    {
         "aodbUniqueId": "20261212788658",
         "Date": "12-12-2026",
         "Flight": "LH 2479",
         "Dest": "LHR",
         "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "H38"
+    },
+    {
+        "aodbUniqueId": "20261212788267",
+        "Date": "12-12-2026",
+        "Flight": "SQ 328",
+        "Dest": "SIN",
+        "AirlineCode": "SQ",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "H38"
@@ -238,7 +238,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "TP",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G32"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261212788578",
@@ -721,6 +721,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G30"
     },
     {
+        "aodbUniqueId": "20261212788771",
+        "Date": "12-12-2026",
+        "Flight": "VL 1843",
+        "Dest": "VLC",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K19"
+    },
+    {
         "aodbUniqueId": "20261212788145",
         "Date": "12-12-2026",
         "Flight": "LH 2275",
@@ -739,16 +749,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z51"
-    },
-    {
-        "aodbUniqueId": "20261212788771",
-        "Date": "12-12-2026",
-        "Flight": "VL 1843",
-        "Dest": "VLC",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "K19"
     },
     {
         "aodbUniqueId": "20261212788769",
@@ -888,7 +888,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K28"
+        "Gate": "G02"
     },
     {
         "aodbUniqueId": "20261212788742",
@@ -938,7 +938,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G30"
+        "Gate": "G26"
     },
     {
         "aodbUniqueId": "20261212788233",
@@ -968,7 +968,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K21"
+        "Gate": "G46"
     },
     {
         "aodbUniqueId": "20261212788263",
@@ -1211,6 +1211,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D16"
     },
     {
+        "aodbUniqueId": "20261212788684",
+        "Date": "12-12-2026",
+        "Flight": "LH 2419",
+        "Dest": "ARN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K28"
+    },
+    {
         "aodbUniqueId": "20261212788683",
         "Date": "12-12-2026",
         "Flight": "VL 1657",
@@ -1219,16 +1229,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K04"
-    },
-    {
-        "aodbUniqueId": "20261212788684",
-        "Date": "12-12-2026",
-        "Flight": "LH 2419",
-        "Dest": "ARN",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "G26"
     },
     {
         "aodbUniqueId": "20261212788225",
@@ -1838,7 +1838,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G46"
+        "Gate": "K21"
     },
     {
         "aodbUniqueId": "20261212788216",
