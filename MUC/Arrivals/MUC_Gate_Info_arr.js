@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "I48",
-        "download_time": "15-12-2026 10:37:49"
+        "download_time": "15-12-2026 11:51:13"
     },
     {
         "aodbUniqueId": "20261215800675",
@@ -68,7 +68,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "K07"
     },
     {
         "aodbUniqueId": "20261215801152",
@@ -241,6 +241,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
+        "aodbUniqueId": "20261215801130",
+        "Date": "15-12-2026",
+        "Flight": "LH 2017",
+        "Dest": "DUS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K16"
+    },
+    {
         "aodbUniqueId": "20261215800846",
         "Date": "15-12-2026",
         "Flight": "VL 2239",
@@ -269,16 +279,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
-    },
-    {
-        "aodbUniqueId": "20261215801130",
-        "Date": "15-12-2026",
-        "Flight": "LH 2017",
-        "Dest": "DUS",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "K16"
     },
     {
         "aodbUniqueId": "20261215801227",
@@ -318,7 +318,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K07"
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261215800663",
@@ -1198,7 +1198,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G44"
+        "Gate": "G34"
     },
     {
         "aodbUniqueId": "20261215800669",
@@ -1971,16 +1971,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G40"
     },
     {
-        "aodbUniqueId": "20261215800959",
-        "Date": "15-12-2026",
-        "Flight": "KU 173",
-        "Dest": "KWI",
-        "AirlineCode": "KU",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "Z48"
-    },
-    {
         "aodbUniqueId": "20261215801233",
         "Date": "15-12-2026",
         "Flight": "LH 2453",
@@ -1989,6 +1979,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K01"
+    },
+    {
+        "aodbUniqueId": "20261215800959",
+        "Date": "15-12-2026",
+        "Flight": "KU 173",
+        "Dest": "KWI",
+        "AirlineCode": "KU",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "Z48"
     },
     {
         "aodbUniqueId": "20261215801048",
@@ -2048,7 +2048,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G40"
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261215800912",
@@ -2318,7 +2318,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K14"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261215800705",
@@ -2498,7 +2498,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "M13"
+        "Gate": "M11"
     },
     {
         "aodbUniqueId": "20261215801265",
@@ -3081,16 +3081,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K22"
     },
     {
-        "aodbUniqueId": "20261215800598",
-        "Date": "15-12-2026",
-        "Flight": "G9 240",
-        "Dest": "SHJ",
-        "AirlineCode": "G9",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "Z51"
-    },
-    {
         "aodbUniqueId": "20261215801073",
         "Date": "15-12-2026",
         "Flight": "LH 2055",
@@ -3099,6 +3089,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K22"
+    },
+    {
+        "aodbUniqueId": "20261215800598",
+        "Date": "15-12-2026",
+        "Flight": "G9 240",
+        "Dest": "SHJ",
+        "AirlineCode": "G9",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "Z51"
     },
     {
         "aodbUniqueId": "20261215800643",
