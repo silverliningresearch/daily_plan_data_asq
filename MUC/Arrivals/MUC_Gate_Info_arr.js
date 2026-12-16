@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "",
-        "download_time": "16-12-2026 16:14:56"
+        "download_time": "16-12-2026 17:23:31"
     },
     {
         "aodbUniqueId": "20261216803750",
@@ -2331,16 +2331,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
-        "aodbUniqueId": "20261216803362",
-        "Date": "16-12-2026",
-        "Flight": "OS 183",
-        "Dest": "VIE",
-        "AirlineCode": "OS",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "K04"
-    },
-    {
         "aodbUniqueId": "20261216803501",
         "Date": "16-12-2026",
         "Flight": "SN 2649",
@@ -2349,6 +2339,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G10"
+    },
+    {
+        "aodbUniqueId": "20261216803362",
+        "Date": "16-12-2026",
+        "Flight": "OS 183",
+        "Dest": "VIE",
+        "AirlineCode": "OS",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K04"
     },
     {
         "aodbUniqueId": "20261216803359",
@@ -2988,7 +2988,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G14"
+        "Gate": "G48"
     },
     {
         "aodbUniqueId": "20261216830921",
