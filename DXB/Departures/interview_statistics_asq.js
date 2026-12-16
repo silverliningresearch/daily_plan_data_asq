@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2023-10-06",
         "quota_id": "EK-BKK",
         "Number of interviews": 10,
-        "download_time": "16-12-2026 09:24:41"
+        "download_time": "16-12-2026 10:38:04"
     },
     {
         "InterviewDate": "2023-10-06",
@@ -15729,5 +15729,10 @@ let interview_statistics_asq = `[
         "InterviewDate": "2026-12-16",
         "quota_id": "FZ-ALA",
         "Number of interviews": 7
+    },
+    {
+        "InterviewDate": "2026-12-16",
+        "quota_id": "FZ-TLV",
+        "Number of interviews": 5
     }
 ] `;
