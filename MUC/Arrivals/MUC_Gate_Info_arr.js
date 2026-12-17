@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "E",
         "Gate": "D11",
-        "download_time": "17-12-2026 17:50:26"
+        "download_time": "17-12-2026 19:06:25"
     },
     {
         "aodbUniqueId": "20261217806405",
@@ -18,7 +18,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K07"
+        "Gate": "K11"
     },
     {
         "aodbUniqueId": "20261217806327",
@@ -158,7 +158,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K18"
+        "Gate": "K25"
     },
     {
         "aodbUniqueId": "20261217806376",
@@ -318,7 +318,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "BA",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "A40"
+        "Gate": "A48"
     },
     {
         "aodbUniqueId": "20261217806236",
@@ -618,7 +618,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "L11"
+        "Gate": "L08"
     },
     {
         "aodbUniqueId": "20261217806166",
@@ -758,7 +758,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "L06"
+        "Gate": "L09"
     },
     {
         "aodbUniqueId": "20261217806629",
@@ -968,7 +968,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "SN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K25"
+        "Gate": "K18"
     },
     {
         "aodbUniqueId": "20261217805995",
@@ -1168,7 +1168,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "K15"
     },
     {
         "aodbUniqueId": "20261217806536",
@@ -1228,7 +1228,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K23"
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261217806097",
@@ -2298,7 +2298,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K15"
+        "Gate": "K04"
     },
     {
         "aodbUniqueId": "20261217806535",
@@ -2318,7 +2318,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "DE",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z48"
+        "Gate": "Z40"
     },
     {
         "aodbUniqueId": "20261217806372",
@@ -2408,7 +2408,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EW",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K04"
+        "Gate": "K23"
     },
     {
         "aodbUniqueId": "20261217806619",
@@ -3368,7 +3368,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K09"
+        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20261217806631",
@@ -3388,7 +3388,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K08"
+        "Gate": "K07"
     },
     {
         "aodbUniqueId": "20261217806104",
