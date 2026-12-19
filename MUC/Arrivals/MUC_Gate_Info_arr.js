@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "E",
         "Gate": "D16",
-        "download_time": "19-12-2026 09:08:30"
+        "download_time": "19-12-2026 10:25:43"
     },
     {
         "aodbUniqueId": "20261219812069",
@@ -1921,16 +1921,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K14"
     },
     {
-        "aodbUniqueId": "20261219812084",
-        "Date": "19-12-2026",
-        "Flight": "XQ 714",
-        "Dest": "ESB",
-        "AirlineCode": "XQ",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": ""
-    },
-    {
         "aodbUniqueId": "20261219812138",
         "Date": "19-12-2026",
         "Flight": "SN 2645",
@@ -1939,6 +1929,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20261219812084",
+        "Date": "19-12-2026",
+        "Flight": "XQ 714",
+        "Dest": "ESB",
+        "AirlineCode": "XQ",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": ""
     },
     {
         "aodbUniqueId": "20261219811972",
@@ -2751,16 +2751,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K06"
     },
     {
-        "aodbUniqueId": "20261219812038",
-        "Date": "19-12-2026",
-        "Flight": "EN 2341",
-        "Dest": "GRZ",
-        "AirlineCode": "EN",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "T2S"
-    },
-    {
         "aodbUniqueId": "20261219811962",
         "Date": "19-12-2026",
         "Flight": "LH 1817",
@@ -2769,6 +2759,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G10"
+    },
+    {
+        "aodbUniqueId": "20261219812038",
+        "Date": "19-12-2026",
+        "Flight": "EN 2341",
+        "Dest": "GRZ",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261219811960",
@@ -3191,16 +3191,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
-        "aodbUniqueId": "20261219811587",
-        "Date": "19-12-2026",
-        "Flight": "CX 301",
-        "Dest": "HKG",
-        "AirlineCode": "CX",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "Z40"
-    },
-    {
         "aodbUniqueId": "20261219811546",
         "Date": "19-12-2026",
         "Flight": "LH 1679",
@@ -3209,6 +3199,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
+    },
+    {
+        "aodbUniqueId": "20261219811587",
+        "Date": "19-12-2026",
+        "Flight": "CX 301",
+        "Dest": "HKG",
+        "AirlineCode": "CX",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "Z40"
     },
     {
         "aodbUniqueId": "20261219812226",
