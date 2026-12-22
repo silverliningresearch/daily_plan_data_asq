@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S",
-        "download_time": "22-12-2026 21:49:45"
+        "download_time": "22-12-2026 23:07:14"
     },
     {
         "aodbUniqueId": "20261222819793",
@@ -1168,7 +1168,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VL",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "H28"
+        "Gate": "H30"
     },
     {
         "aodbUniqueId": "20261222820275",
@@ -1291,21 +1291,21 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G20"
     },
     {
-        "aodbUniqueId": "20261222819980",
-        "Date": "22-12-2026",
-        "Flight": "4Y 315",
-        "Dest": "LPA",
-        "AirlineCode": "4Y",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "T2S"
-    },
-    {
         "aodbUniqueId": "20261222819757",
         "Date": "22-12-2026",
         "Flight": "LH 2033",
         "Dest": "DUS",
         "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
+        "aodbUniqueId": "20261222819980",
+        "Date": "22-12-2026",
+        "Flight": "4Y 315",
+        "Dest": "LPA",
+        "AirlineCode": "4Y",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
@@ -1831,6 +1831,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "I38"
     },
     {
+        "aodbUniqueId": "20261222819987",
+        "Date": "22-12-2026",
+        "Flight": "IB 1315",
+        "Dest": "MAD",
+        "AirlineCode": "IB",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
+        "Gate": ""
+    },
+    {
         "aodbUniqueId": "20261222819667",
         "Date": "22-12-2026",
         "Flight": "IV 8250",
@@ -1849,16 +1859,6 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "L11"
-    },
-    {
-        "aodbUniqueId": "20261222819987",
-        "Date": "22-12-2026",
-        "Flight": "IB 1315",
-        "Dest": "MAD",
-        "AirlineCode": "IB",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": ""
     },
     {
         "aodbUniqueId": "20261222820086",
@@ -3128,7 +3128,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G30"
+        "Gate": "G18"
     },
     {
         "aodbUniqueId": "20261222820287",

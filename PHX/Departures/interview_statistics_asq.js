@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2025-01-09",
         "quota_id": "AA-MEX",
         "Number of interviews": 6,
-        "download_time": "23-12-2026 00:53:53"
+        "download_time": "23-12-2026 02:08:45"
     },
     {
         "InterviewDate": "2025-01-09",
@@ -12713,7 +12713,17 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-ATL",
-        "Number of interviews": 1
+        "Number of interviews": 4
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-BNA",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-BOS",
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-12-22",
@@ -12722,27 +12732,52 @@ let interview_statistics_asq = `[
     },
     {
         "InterviewDate": "2026-12-22",
+        "quota_id": "AA-IND",
+        "Number of interviews": 4
+    },
+    {
+        "InterviewDate": "2026-12-22",
         "quota_id": "AA-JFK",
-        "Number of interviews": 3
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-MEX",
-        "Number of interviews": 1
+        "Number of interviews": 6
     },
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-OGG",
-        "Number of interviews": 1
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-PHL",
+        "Number of interviews": 14
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-RDU",
+        "Number of interviews": 6
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-SAN",
         "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "UA-SFO",
+        "Number of interviews": 3
     },
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "WN-MCO",
         "Number of interviews": 3
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "WN-PIT",
+        "Number of interviews": 6
     }
 ] `;
