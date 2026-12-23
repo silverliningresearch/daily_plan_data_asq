@@ -3,7 +3,7 @@ let interview_statistics_asq = `[
         "InterviewDate": "2025-01-09",
         "quota_id": "AA-MEX",
         "Number of interviews": 6,
-        "download_time": "23-12-2026 03:32:18"
+        "download_time": "23-12-2026 04:46:58"
     },
     {
         "InterviewDate": "2025-01-09",
@@ -12713,7 +12713,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-ABQ",
-        "Number of interviews": 2
+        "Number of interviews": 6
     },
     {
         "InterviewDate": "2026-12-22",
@@ -12733,7 +12733,7 @@ let interview_statistics_asq = `[
     {
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-CMH",
-        "Number of interviews": 1
+        "Number of interviews": 4
     },
     {
         "InterviewDate": "2026-12-22",
@@ -12774,6 +12774,16 @@ let interview_statistics_asq = `[
         "InterviewDate": "2026-12-22",
         "quota_id": "AA-SAN",
         "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-SBA",
+        "Number of interviews": 1
+    },
+    {
+        "InterviewDate": "2026-12-22",
+        "quota_id": "AA-SJC",
+        "Number of interviews": 7
     },
     {
         "InterviewDate": "2026-12-22",
