@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "L26",
-        "download_time": "24-12-2026 20:43:53"
+        "download_time": "24-12-2026 21:59:00"
     },
     {
         "aodbUniqueId": "20261224824994",
@@ -2251,16 +2251,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
-        "aodbUniqueId": "20261224824900",
-        "Date": "24-12-2026",
-        "Flight": "LH 639",
-        "Dest": "DXB",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "M11"
-    },
-    {
         "aodbUniqueId": "20261224825063",
         "Date": "24-12-2026",
         "Flight": "LH 2309",
@@ -2269,6 +2259,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S"
+    },
+    {
+        "aodbUniqueId": "20261224824900",
+        "Date": "24-12-2026",
+        "Flight": "LH 639",
+        "Dest": "DXB",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "M11"
     },
     {
         "aodbUniqueId": "20261224825098",
