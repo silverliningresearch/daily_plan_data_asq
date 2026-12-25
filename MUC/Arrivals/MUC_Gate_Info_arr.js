@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K16",
-        "download_time": "25-12-2026 12:43:04"
+        "download_time": "25-12-2026 13:57:38"
     },
     {
         "aodbUniqueId": "20261225827129",
@@ -378,7 +378,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K06"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261225827170",
@@ -488,7 +488,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K07"
+        "Gate": "K06"
     },
     {
         "aodbUniqueId": "20261225827062",
@@ -668,7 +668,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "X3",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z50"
+        "Gate": ""
     },
     {
         "aodbUniqueId": "20261225827244",
@@ -788,7 +788,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "KM",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G30"
+        "Gate": "G46"
     },
     {
         "aodbUniqueId": "20261225827332",
@@ -1488,7 +1488,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "X3",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z46"
+        "Gate": ""
     },
     {
         "aodbUniqueId": "20261225827192",
@@ -1761,16 +1761,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "Z40"
     },
     {
-        "aodbUniqueId": "20261225826942",
-        "Date": "25-12-2026",
-        "Flight": "KU 173",
-        "Dest": "KWI",
-        "AirlineCode": "KU",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "Z44"
-    },
-    {
         "aodbUniqueId": "20261225827166",
         "Date": "25-12-2026",
         "Flight": "TP 554",
@@ -1779,6 +1769,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G32"
+    },
+    {
+        "aodbUniqueId": "20261225826942",
+        "Date": "25-12-2026",
+        "Flight": "KU 173",
+        "Dest": "KWI",
+        "AirlineCode": "KU",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "Z44"
     },
     {
         "aodbUniqueId": "20261225827194",
