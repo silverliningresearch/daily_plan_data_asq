@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G16",
-        "download_time": "26-12-2026 18:37:42"
+        "download_time": "26-12-2026 19:55:14"
     },
     {
         "aodbUniqueId": "20261226829440",
@@ -198,7 +198,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K04"
+        "Gate": "K28"
     },
     {
         "aodbUniqueId": "20261226829341",
@@ -608,7 +608,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "VY",
         "terminalIdentifier": "1",
         "TerminalArea": "E",
-        "Gate": "D16"
+        "Gate": "D11"
     },
     {
         "aodbUniqueId": "20261226828921",
@@ -2291,16 +2291,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G28"
     },
     {
-        "aodbUniqueId": "20261226829201",
-        "Date": "26-12-2026",
-        "Flight": "DE 1413",
-        "Dest": "FUE",
-        "AirlineCode": "DE",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": "D03"
-    },
-    {
         "aodbUniqueId": "20261226829401",
         "Date": "26-12-2026",
         "Flight": "VL 2505",
@@ -2309,6 +2299,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "H28"
+    },
+    {
+        "aodbUniqueId": "20261226829201",
+        "Date": "26-12-2026",
+        "Flight": "DE 1413",
+        "Dest": "FUE",
+        "AirlineCode": "DE",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
+        "Gate": "D03"
     },
     {
         "aodbUniqueId": "20261226829424",
