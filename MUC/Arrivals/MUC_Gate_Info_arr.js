@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G16",
-        "download_time": "26-12-2026 15:57:32"
+        "download_time": "26-12-2026 17:17:10"
     },
     {
         "aodbUniqueId": "20261226829440",
@@ -238,7 +238,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G14"
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261226829463",
@@ -561,16 +561,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K05"
     },
     {
-        "aodbUniqueId": "20261226829270",
-        "Date": "26-12-2026",
-        "Flight": "TP 554",
-        "Dest": "LIS",
-        "AirlineCode": "TP",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "G28"
-    },
-    {
         "aodbUniqueId": "20261226829226",
         "Date": "26-12-2026",
         "Flight": "A3 806",
@@ -579,6 +569,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K19"
+    },
+    {
+        "aodbUniqueId": "20261226829270",
+        "Date": "26-12-2026",
+        "Flight": "TP 554",
+        "Dest": "LIS",
+        "AirlineCode": "TP",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G28"
     },
     {
         "aodbUniqueId": "20261226829014",
@@ -1578,7 +1578,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G28"
+        "Gate": "G14"
     },
     {
         "aodbUniqueId": "20261226829469",
@@ -2188,7 +2188,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "WY",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z46"
+        "Gate": "Z50"
     },
     {
         "aodbUniqueId": "20261226828986",
