@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K23",
-        "download_time": "28-12-2026 22:13:04"
+        "download_time": "28-12-2026 23:26:43"
     },
     {
         "aodbUniqueId": "20261228833712",
@@ -2671,16 +2671,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G20"
     },
     {
-        "aodbUniqueId": "20261228834071",
-        "Date": "28-12-2026",
-        "Flight": "IB 1313",
-        "Dest": "MAD",
-        "AirlineCode": "IB",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": ""
-    },
-    {
         "aodbUniqueId": "20261228834213",
         "Date": "28-12-2026",
         "Flight": "DE 025",
@@ -2688,6 +2678,16 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "DE",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
+        "Gate": ""
+    },
+    {
+        "aodbUniqueId": "20261228834071",
+        "Date": "28-12-2026",
+        "Flight": "IB 1313",
+        "Dest": "MAD",
+        "AirlineCode": "IB",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
         "Gate": ""
     },
     {
