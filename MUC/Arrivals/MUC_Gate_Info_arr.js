@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K23",
-        "download_time": "28-12-2026 20:57:42"
+        "download_time": "28-12-2026 22:13:04"
     },
     {
         "aodbUniqueId": "20261228833712",
@@ -2271,16 +2271,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
-        "aodbUniqueId": "20261228833700",
-        "Date": "28-12-2026",
-        "Flight": "AY 1405",
-        "Dest": "HEL",
-        "AirlineCode": "AY",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": "D01"
-    },
-    {
         "aodbUniqueId": "20261228833852",
         "Date": "28-12-2026",
         "Flight": "LO 355",
@@ -2289,6 +2279,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K16"
+    },
+    {
+        "aodbUniqueId": "20261228833700",
+        "Date": "28-12-2026",
+        "Flight": "AY 1405",
+        "Dest": "HEL",
+        "AirlineCode": "AY",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
+        "Gate": "D01"
     },
     {
         "aodbUniqueId": "20261228834154",
