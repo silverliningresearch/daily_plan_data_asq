@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G20",
-        "download_time": "30-12-2026 07:06:15"
+        "download_time": "30-12-2026 08:19:46"
     },
     {
         "aodbUniqueId": "20261230839060",
@@ -178,7 +178,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EW",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G40"
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261230838922",
@@ -668,7 +668,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "XQ",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": ""
+        "Gate": "Z50"
     },
     {
         "aodbUniqueId": "20261230839144",
@@ -2718,7 +2718,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "AZ",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261230838771",
