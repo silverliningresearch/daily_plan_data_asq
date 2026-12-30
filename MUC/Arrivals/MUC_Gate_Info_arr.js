@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G20",
-        "download_time": "30-12-2026 04:36:51"
+        "download_time": "30-12-2026 05:52:41"
     },
     {
         "aodbUniqueId": "20261230839060",
@@ -78,7 +78,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G82"
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261230839090",
@@ -268,7 +268,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "L21"
+        "Gate": "L25"
     },
     {
         "aodbUniqueId": "20261230839147",
@@ -709,6 +709,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G44"
+    },
+    {
+        "aodbUniqueId": "20261230839089",
+        "Date": "30-12-2026",
+        "Flight": "LH 2129",
+        "Dest": "DRS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G46"
     },
     {
         "aodbUniqueId": "20261230838908",
@@ -1258,7 +1268,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "T2S"
+        "Gate": "G82"
     },
     {
         "aodbUniqueId": "20261230838704",
@@ -1468,7 +1478,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "L25"
+        "Gate": "L21"
     },
     {
         "aodbUniqueId": "20261230838839",
@@ -2008,7 +2018,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G82"
+        "Gate": "G81"
     },
     {
         "aodbUniqueId": "20261230839054",
@@ -2768,7 +2778,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "UA",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "H14"
+        "Gate": "H18"
     },
     {
         "aodbUniqueId": "20261230839091",
@@ -2808,7 +2818,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "UA",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "H18"
+        "Gate": "H14"
     },
     {
         "aodbUniqueId": "20261230838764",
