@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S",
-        "download_time": "31-12-2026 16:10:26"
+        "download_time": "31-12-2026 17:26:00"
     },
     {
         "aodbUniqueId": "20261231841437",
@@ -158,7 +158,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "4Y",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G04"
+        "Gate": "K08"
     },
     {
         "aodbUniqueId": "20261231840959",
@@ -328,7 +328,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K15"
+        "Gate": "G04"
     },
     {
         "aodbUniqueId": "20261231840976",
@@ -1661,16 +1661,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K11"
     },
     {
-        "aodbUniqueId": "20261231841105",
-        "Date": "31-12-2026",
-        "Flight": "LH 453",
-        "Dest": "LAX",
-        "AirlineCode": "LH",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "H48"
-    },
-    {
         "aodbUniqueId": "20261231841209",
         "Date": "31-12-2026",
         "Flight": "BA 954",
@@ -1679,6 +1669,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "A40"
+    },
+    {
+        "aodbUniqueId": "20261231841105",
+        "Date": "31-12-2026",
+        "Flight": "LH 453",
+        "Dest": "LAX",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "H48"
     },
     {
         "aodbUniqueId": "20261231841426",
@@ -1841,16 +1841,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K16"
     },
     {
-        "aodbUniqueId": "20261231841080",
-        "Date": "31-12-2026",
-        "Flight": "VL 2021",
-        "Dest": "DUS",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "T2S"
-    },
-    {
         "aodbUniqueId": "20261231841150",
         "Date": "31-12-2026",
         "Flight": "BA 952",
@@ -1859,6 +1849,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "A40"
+    },
+    {
+        "aodbUniqueId": "20261231841080",
+        "Date": "31-12-2026",
+        "Flight": "VL 2021",
+        "Dest": "DUS",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20261231841028",
