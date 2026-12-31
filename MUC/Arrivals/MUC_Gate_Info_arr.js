@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S",
-        "download_time": "31-12-2026 02:35:50"
+        "download_time": "31-12-2026 03:48:51"
     },
     {
         "aodbUniqueId": "20261231841437",
@@ -1101,16 +1101,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G16"
     },
     {
-        "aodbUniqueId": "20261231841117",
-        "Date": "31-12-2026",
-        "Flight": "VY 1164",
-        "Dest": "BCN",
-        "AirlineCode": "VY",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": "D03"
-    },
-    {
         "aodbUniqueId": "20261231841265",
         "Date": "31-12-2026",
         "Flight": "EJU2975",
@@ -1119,6 +1109,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "D",
         "Gate": "D06"
+    },
+    {
+        "aodbUniqueId": "20261231841117",
+        "Date": "31-12-2026",
+        "Flight": "VY 1164",
+        "Dest": "BCN",
+        "AirlineCode": "VY",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
+        "Gate": "D03"
     },
     {
         "aodbUniqueId": "20261231841298",
@@ -1338,7 +1338,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "DL",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "A44"
+        "Gate": "A46"
     },
     {
         "aodbUniqueId": "20261231841119",
@@ -1468,7 +1468,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "PC",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z49"
+        "Gate": "Z45"
     },
     {
         "aodbUniqueId": "20261231841165",
@@ -1978,7 +1978,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "TK",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "Z42"
+        "Gate": "Z49"
     },
     {
         "aodbUniqueId": "20261231841476",
@@ -2098,7 +2098,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "EZ",
         "terminalIdentifier": "1",
         "TerminalArea": "B",
-        "Gate": "A49"
+        "Gate": "A45"
     },
     {
         "aodbUniqueId": "20261231841291",
