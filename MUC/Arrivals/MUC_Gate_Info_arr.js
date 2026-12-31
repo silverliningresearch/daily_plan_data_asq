@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "T2S",
-        "download_time": "31-12-2026 01:31:27"
+        "download_time": "31-12-2026 02:35:50"
     },
     {
         "aodbUniqueId": "20261231841437",
@@ -838,7 +838,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G30"
+        "Gate": "G32"
     },
     {
         "aodbUniqueId": "20261231841218",
@@ -1661,16 +1661,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K11"
     },
     {
-        "aodbUniqueId": "20261231841209",
-        "Date": "31-12-2026",
-        "Flight": "BA 954",
-        "Dest": "LHR",
-        "AirlineCode": "BA",
-        "terminalIdentifier": "1",
-        "TerminalArea": "B",
-        "Gate": "A40"
-    },
-    {
         "aodbUniqueId": "20261231841105",
         "Date": "31-12-2026",
         "Flight": "LH 453",
@@ -1679,6 +1669,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "H48"
+    },
+    {
+        "aodbUniqueId": "20261231841209",
+        "Date": "31-12-2026",
+        "Flight": "BA 954",
+        "Dest": "LHR",
+        "AirlineCode": "BA",
+        "terminalIdentifier": "1",
+        "TerminalArea": "B",
+        "Gate": "A40"
     },
     {
         "aodbUniqueId": "20261231841426",
@@ -1908,7 +1908,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G32"
+        "Gate": "G30"
     },
     {
         "aodbUniqueId": "20261231841027",
@@ -2238,7 +2238,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "TP",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G10"
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20261231841182",
