@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K01",
-        "download_time": "01-01-2027 07:49:49"
+        "download_time": "01-01-2027 09:03:29"
     },
     {
         "aodbUniqueId": "20270101843492",
@@ -621,16 +621,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G10"
     },
     {
-        "aodbUniqueId": "20270101843229",
-        "Date": "01-01-2027",
-        "Flight": "VL 2147",
-        "Dest": "STR",
-        "AirlineCode": "VL",
-        "terminalIdentifier": "2",
-        "TerminalArea": "H",
-        "Gate": "G40"
-    },
-    {
         "aodbUniqueId": "20270101843214",
         "Date": "01-01-2027",
         "Flight": "LH 2139",
@@ -639,6 +629,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G16"
+    },
+    {
+        "aodbUniqueId": "20270101843229",
+        "Date": "01-01-2027",
+        "Flight": "VL 2147",
+        "Dest": "STR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20270101843185",
