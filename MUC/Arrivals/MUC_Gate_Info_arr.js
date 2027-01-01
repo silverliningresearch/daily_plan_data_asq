@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K01",
-        "download_time": "01-01-2027 09:03:29"
+        "download_time": "01-01-2027 10:17:24"
     },
     {
         "aodbUniqueId": "20270101843492",
@@ -1901,16 +1901,6 @@ let MUC_Gate_Info_arr = `[
         "Gate": ""
     },
     {
-        "aodbUniqueId": "20270101843353",
-        "Date": "01-01-2027",
-        "Flight": "VY 1164",
-        "Dest": "BCN",
-        "AirlineCode": "VY",
-        "terminalIdentifier": "1",
-        "TerminalArea": "D",
-        "Gate": "D11"
-    },
-    {
         "aodbUniqueId": "20270101843511",
         "Date": "01-01-2027",
         "Flight": "TP 556",
@@ -1919,6 +1909,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20270101843353",
+        "Date": "01-01-2027",
+        "Flight": "VY 1164",
+        "Dest": "BCN",
+        "AirlineCode": "VY",
+        "terminalIdentifier": "1",
+        "TerminalArea": "D",
+        "Gate": "D11"
     },
     {
         "aodbUniqueId": "20270101843407",
