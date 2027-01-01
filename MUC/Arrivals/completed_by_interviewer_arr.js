@@ -4,7 +4,7 @@ let completed_by_interviewer_arr = `[
         "Interview_Date": "2026-07-15",
         "completed_interviews": 13,
         "Surveys": "ASQ Arrivals",
-        "download_time": "01-01-2027 16:27:53"
+        "download_time": "01-01-2027 17:41:44"
     },
     {
         "InterviewerID": "bfaure",
@@ -127,6 +127,12 @@ let completed_by_interviewer_arr = `[
         "Surveys": "ASQ Arrivals"
     },
     {
+        "InterviewerID": "gy",
+        "Interview_Date": "2027-01-01",
+        "completed_interviews": 2,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
         "InterviewerID": "meumont",
         "Interview_Date": "2026-07-09",
         "completed_interviews": 12,
@@ -148,6 +154,12 @@ let completed_by_interviewer_arr = `[
         "InterviewerID": "meumont",
         "Interview_Date": "2026-08-06",
         "completed_interviews": 13,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "mgl",
+        "Interview_Date": "2027-01-01",
+        "completed_interviews": 3,
         "Surveys": "ASQ Arrivals"
     },
     {
