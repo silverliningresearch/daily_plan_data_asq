@@ -1,99 +1,201 @@
 let completed_by_interviewer_arr = `[
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-11-04",
-        "completed_interviews": 1,
+        "Interview_Date": "2026-07-15",
+        "completed_interviews": 13,
         "Surveys": "ASQ Arrivals",
-        "download_time": "31-12-2026 12:22:17"
+        "download_time": "01-01-2027 05:59:13"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-11-12",
-        "completed_interviews": 16,
+        "Interview_Date": "2026-07-20",
+        "completed_interviews": 13,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-11-24",
+        "Interview_Date": "2026-07-28",
+        "completed_interviews": 12,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-08-01",
+        "completed_interviews": 13,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-08-04",
+        "completed_interviews": 12,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-08-07",
+        "completed_interviews": 13,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-08-09",
+        "completed_interviews": 7,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-09-01",
+        "completed_interviews": 11,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-09-03",
+        "completed_interviews": 7,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-09-04",
         "completed_interviews": 15,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-11-26",
+        "Interview_Date": "2026-09-06",
+        "completed_interviews": 10,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-09-11",
         "completed_interviews": 9,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "bfaure",
-        "Interview_Date": "2026-12-08",
-        "completed_interviews": 40,
+        "Interview_Date": "2026-09-16",
+        "completed_interviews": 5,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "bfaure",
+        "Interview_Date": "2026-09-17",
+        "completed_interviews": 13,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-11-18",
-        "completed_interviews": 16,
+        "Interview_Date": "2026-07-01",
+        "completed_interviews": 13,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-11-28",
+        "Interview_Date": "2026-07-17",
+        "completed_interviews": 13,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "cruffenach",
+        "Interview_Date": "2026-08-02",
+        "completed_interviews": 11,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "cruffenach",
+        "Interview_Date": "2026-08-10",
+        "completed_interviews": 12,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "cruffenach",
+        "Interview_Date": "2026-08-29",
+        "completed_interviews": 1,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "cruffenach",
+        "Interview_Date": "2026-09-09",
+        "completed_interviews": 11,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "cruffenach",
+        "Interview_Date": "2026-09-16",
+        "completed_interviews": 5,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "meumont",
+        "Interview_Date": "2026-07-09",
+        "completed_interviews": 12,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "meumont",
+        "Interview_Date": "2026-07-18",
+        "completed_interviews": 13,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "meumont",
+        "Interview_Date": "2026-08-05",
         "completed_interviews": 14,
         "Surveys": "ASQ Arrivals"
     },
     {
-        "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-12-08",
-        "completed_interviews": 20,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
-        "InterviewerID": "cruffenach",
-        "Interview_Date": "2026-12-09",
-        "completed_interviews": 2,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
         "InterviewerID": "meumont",
-        "Interview_Date": "2026-11-13",
-        "completed_interviews": 16,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
-        "InterviewerID": "meumont",
-        "Interview_Date": "2026-11-19",
-        "completed_interviews": 15,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
-        "InterviewerID": "meumont",
-        "Interview_Date": "2026-12-08",
-        "completed_interviews": 27,
-        "Surveys": "ASQ Arrivals"
-    },
-    {
-        "InterviewerID": "nmessan",
-        "Interview_Date": "2026-11-16",
+        "Interview_Date": "2026-08-06",
         "completed_interviews": 13,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-12-06",
-        "completed_interviews": 8,
+        "Interview_Date": "2026-07-05",
+        "completed_interviews": 12,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-12-08",
-        "completed_interviews": 41,
+        "Interview_Date": "2026-07-08",
+        "completed_interviews": 12,
         "Surveys": "ASQ Arrivals"
     },
     {
         "InterviewerID": "nmessan",
-        "Interview_Date": "2026-12-09",
-        "completed_interviews": 6,
+        "Interview_Date": "2026-07-25",
+        "completed_interviews": 9,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-08-03",
+        "completed_interviews": 10,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-08-14",
+        "completed_interviews": 9,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-08-29",
+        "completed_interviews": 11,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-09-03",
+        "completed_interviews": 10,
+        "Surveys": "ASQ Arrivals"
+    },
+    {
+        "InterviewerID": "nmessan",
+        "Interview_Date": "2026-09-12",
+        "completed_interviews": 11,
         "Surveys": "ASQ Arrivals"
     }
 ] `;
