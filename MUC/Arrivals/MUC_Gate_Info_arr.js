@@ -8,7 +8,7 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z41",
-        "download_time": "02-01-2027 03:27:22"
+        "download_time": "02-01-2027 04:41:05"
     },
     {
         "aodbUniqueId": "20270102845148",
@@ -158,7 +158,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "G44"
+        "Gate": "K05"
     },
     {
         "aodbUniqueId": "20270102845212",
@@ -228,7 +228,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K09"
+        "Gate": "K15"
     },
     {
         "aodbUniqueId": "20270102845146",
@@ -239,6 +239,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K03"
+    },
+    {
+        "aodbUniqueId": "20270102845203",
+        "Date": "02-01-2027",
+        "Flight": "4Y 451",
+        "Dest": "PMI",
+        "AirlineCode": "4Y",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845222",
@@ -301,6 +311,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "K04"
     },
     {
+        "aodbUniqueId": "20270102845247",
+        "Date": "02-01-2027",
+        "Flight": "LH 1831",
+        "Dest": "BIO",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G20"
+    },
+    {
         "aodbUniqueId": "20270102845501",
         "Date": "02-01-2027",
         "Flight": "JU 340",
@@ -361,6 +381,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "T2S"
     },
     {
+        "aodbUniqueId": "20270102845239",
+        "Date": "02-01-2027",
+        "Flight": "LH 1885",
+        "Dest": "LIN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G04"
+    },
+    {
         "aodbUniqueId": "20270102845405",
         "Date": "02-01-2027",
         "Flight": "BA 944",
@@ -378,7 +408,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "SN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K10"
+        "Gate": "K01"
     },
     {
         "aodbUniqueId": "20270102845460",
@@ -388,7 +418,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "M13"
+        "Gate": "I38"
     },
     {
         "aodbUniqueId": "20270102845345",
@@ -591,6 +621,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D03"
     },
     {
+        "aodbUniqueId": "20270102845339",
+        "Date": "02-01-2027",
+        "Flight": "LH 1781",
+        "Dest": "LIS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G34"
+    },
+    {
         "aodbUniqueId": "20270102845562",
         "Date": "02-01-2027",
         "Flight": "PC 1023",
@@ -651,6 +691,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G82"
     },
     {
+        "aodbUniqueId": "20270102845593",
+        "Date": "02-01-2027",
+        "Flight": "EN 2163",
+        "Dest": "TRN",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G81"
+    },
+    {
         "aodbUniqueId": "20270102845324",
         "Date": "02-01-2027",
         "Flight": "VL 1657",
@@ -669,6 +719,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "H44"
+    },
+    {
+        "aodbUniqueId": "20270102845343",
+        "Date": "02-01-2027",
+        "Flight": "LH 2091",
+        "Dest": "HAJ",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845503",
@@ -758,7 +818,17 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "M09"
+        "Gate": "M07"
+    },
+    {
+        "aodbUniqueId": "20270102845461",
+        "Date": "02-01-2027",
+        "Flight": "LH 2395",
+        "Dest": "BSL",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845664",
@@ -818,7 +888,17 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "H38"
+        "Gate": "L13"
+    },
+    {
+        "aodbUniqueId": "20270102845386",
+        "Date": "02-01-2027",
+        "Flight": "EN 1925",
+        "Dest": "VCE",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G32"
     },
     {
         "aodbUniqueId": "20270102845071",
@@ -891,6 +971,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G30"
     },
     {
+        "aodbUniqueId": "20270102845142",
+        "Date": "02-01-2027",
+        "Flight": "LH 2005",
+        "Dest": "DUS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
         "aodbUniqueId": "20270102845380",
         "Date": "02-01-2027",
         "Flight": "LH 2559",
@@ -961,6 +1051,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D22"
     },
     {
+        "aodbUniqueId": "20270102845635",
+        "Date": "02-01-2027",
+        "Flight": "LH 2283",
+        "Dest": "BRU",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K06"
+    },
+    {
         "aodbUniqueId": "20270102845081",
         "Date": "02-01-2027",
         "Flight": "LH 2495",
@@ -1018,7 +1118,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "M13"
+        "Gate": "M15"
     },
     {
         "aodbUniqueId": "20270102845240",
@@ -1091,6 +1191,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "H34"
     },
     {
+        "aodbUniqueId": "20270102845080",
+        "Date": "02-01-2027",
+        "Flight": "EN 2341",
+        "Dest": "GRZ",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
         "aodbUniqueId": "20270102845042",
         "Date": "02-01-2027",
         "Flight": "4Y 1285",
@@ -1141,6 +1251,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G16"
     },
     {
+        "aodbUniqueId": "20270102845706",
+        "Date": "02-01-2027",
+        "Flight": "VL 1807",
+        "Dest": "MAD",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
         "aodbUniqueId": "20270102845230",
         "Date": "02-01-2027",
         "Flight": "SK 2657",
@@ -1169,6 +1289,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G48"
+    },
+    {
+        "aodbUniqueId": "20270102845114",
+        "Date": "02-01-2027",
+        "Flight": "LH 2055",
+        "Dest": "HAM",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G30"
     },
     {
         "aodbUniqueId": "20270102845352",
@@ -1209,6 +1339,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G30"
+    },
+    {
+        "aodbUniqueId": "20270102845551",
+        "Date": "02-01-2027",
+        "Flight": "VL 2507",
+        "Dest": "MAN",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2N"
     },
     {
         "aodbUniqueId": "20270102845528",
@@ -1279,6 +1419,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "D",
         "Gate": "D03"
+    },
+    {
+        "aodbUniqueId": "20270102845505",
+        "Date": "02-01-2027",
+        "Flight": "LH 2275",
+        "Dest": "NCE",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G40"
     },
     {
         "aodbUniqueId": "20270102845507",
@@ -1381,6 +1531,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "D11"
     },
     {
+        "aodbUniqueId": "20270102845452",
+        "Date": "02-01-2027",
+        "Flight": "EN 1939",
+        "Dest": "FLR",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G82"
+    },
+    {
         "aodbUniqueId": "20270102845359",
         "Date": "02-01-2027",
         "Flight": "VY 1164",
@@ -1429,6 +1589,26 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G04"
+    },
+    {
+        "aodbUniqueId": "20270102845604",
+        "Date": "02-01-2027",
+        "Flight": "LH 1785",
+        "Dest": "OPO",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K07"
+    },
+    {
+        "aodbUniqueId": "20270102845200",
+        "Date": "02-01-2027",
+        "Flight": "LH 1817",
+        "Dest": "BCN",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G10"
     },
     {
         "aodbUniqueId": "20270102845395",
@@ -1561,6 +1741,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "C06"
     },
     {
+        "aodbUniqueId": "20270102845576",
+        "Date": "02-01-2027",
+        "Flight": "LH 1683",
+        "Dest": "BUD",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K16"
+    },
+    {
         "aodbUniqueId": "20270102845524",
         "Date": "02-01-2027",
         "Flight": "XQ 132",
@@ -1579,6 +1769,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z50"
+    },
+    {
+        "aodbUniqueId": "20270102845632",
+        "Date": "02-01-2027",
+        "Flight": "VL 1809",
+        "Dest": "BCN",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K16"
     },
     {
         "aodbUniqueId": "20270102845188",
@@ -1639,6 +1839,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z47"
+    },
+    {
+        "aodbUniqueId": "20270102845179",
+        "Date": "02-01-2027",
+        "Flight": "LH 2439",
+        "Dest": "CPH",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K14"
     },
     {
         "aodbUniqueId": "20270102845634",
@@ -1721,6 +1931,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G10"
     },
     {
+        "aodbUniqueId": "20270102845620",
+        "Date": "02-01-2027",
+        "Flight": "VL 2487",
+        "Dest": "LHR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2N"
+    },
+    {
         "aodbUniqueId": "20270102845084",
         "Date": "02-01-2027",
         "Flight": "FI 532",
@@ -1729,6 +1949,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "D",
         "Gate": "D06"
+    },
+    {
+        "aodbUniqueId": "20270102845660",
+        "Date": "02-01-2027",
+        "Flight": "LH 2383",
+        "Dest": "GVA",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845130",
@@ -1748,7 +1978,17 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "KM",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K20"
+        "Gate": "K18"
+    },
+    {
+        "aodbUniqueId": "20270102845252",
+        "Date": "02-01-2027",
+        "Flight": "LH 453",
+        "Dest": "LAX",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "L26"
     },
     {
         "aodbUniqueId": "20270102845174",
@@ -1759,6 +1999,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "D",
         "Gate": "D01"
+    },
+    {
+        "aodbUniqueId": "20270102845282",
+        "Date": "02-01-2027",
+        "Flight": "LH 096",
+        "Dest": "FRA",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G34"
     },
     {
         "aodbUniqueId": "20270102845292",
@@ -1831,6 +2081,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G32"
     },
     {
+        "aodbUniqueId": "20270102845129",
+        "Date": "02-01-2027",
+        "Flight": "LH 683",
+        "Dest": "TLV",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": ""
+    },
+    {
         "aodbUniqueId": "20270102845136",
         "Date": "02-01-2027",
         "Flight": "BA 952",
@@ -1869,6 +2129,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z49"
+    },
+    {
+        "aodbUniqueId": "20270102845702",
+        "Date": "02-01-2027",
+        "Flight": "LH 2145",
+        "Dest": "STR",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845556",
@@ -1958,7 +2228,17 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K10"
+        "Gate": "K07"
+    },
+    {
+        "aodbUniqueId": "20270102845165",
+        "Date": "02-01-2027",
+        "Flight": "LH 2485",
+        "Dest": "LHR",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "L04"
     },
     {
         "aodbUniqueId": "20270102845193",
@@ -2121,6 +2401,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "H02"
     },
     {
+        "aodbUniqueId": "20270102845483",
+        "Date": "02-01-2027",
+        "Flight": "OS 183",
+        "Dest": "VIE",
+        "AirlineCode": "OS",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K12"
+    },
+    {
         "aodbUniqueId": "20270102845610",
         "Date": "02-01-2027",
         "Flight": "LH 2261",
@@ -2218,7 +2508,7 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LH",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "L15"
+        "Gate": "L13"
     },
     {
         "aodbUniqueId": "20270102845283",
@@ -2229,6 +2519,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "G04"
+    },
+    {
+        "aodbUniqueId": "20270102845311",
+        "Date": "02-01-2027",
+        "Flight": "LH 2509",
+        "Dest": "BHX",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "H26"
     },
     {
         "aodbUniqueId": "20270102845375",
@@ -2259,6 +2559,26 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K16"
+    },
+    {
+        "aodbUniqueId": "20270102845303",
+        "Date": "02-01-2027",
+        "Flight": "LH 2311",
+        "Dest": "AMS",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K22"
+    },
+    {
+        "aodbUniqueId": "20270102845166",
+        "Date": "02-01-2027",
+        "Flight": "LH 2109",
+        "Dest": "BRE",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G10"
     },
     {
         "aodbUniqueId": "20270102845424",
@@ -2329,6 +2649,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "K14"
+    },
+    {
+        "aodbUniqueId": "20270102845271",
+        "Date": "02-01-2027",
+        "Flight": "VL 2123",
+        "Dest": "DRS",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
     },
     {
         "aodbUniqueId": "20270102845274",
@@ -2441,6 +2771,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "G18"
     },
     {
+        "aodbUniqueId": "20270102845207",
+        "Date": "02-01-2027",
+        "Flight": "LH 1873",
+        "Dest": "FCO",
+        "AirlineCode": "LH",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "G40"
+    },
+    {
         "aodbUniqueId": "20270102845232",
         "Date": "02-01-2027",
         "Flight": "LH 108",
@@ -2461,6 +2801,16 @@ let MUC_Gate_Info_arr = `[
         "Gate": "H14"
     },
     {
+        "aodbUniqueId": "20270102845360",
+        "Date": "02-01-2027",
+        "Flight": "VL 1973",
+        "Dest": "CGN",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
         "aodbUniqueId": "20270102845404",
         "Date": "02-01-2027",
         "Flight": "BT 225",
@@ -2478,13 +2828,23 @@ let MUC_Gate_Info_arr = `[
         "AirlineCode": "LO",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
-        "Gate": "K12"
+        "Gate": "K20"
     },
     {
         "aodbUniqueId": "20270102845607",
         "Date": "02-01-2027",
         "Flight": "EN 2371",
         "Dest": "ZRH",
+        "AirlineCode": "EN",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "T2S"
+    },
+    {
+        "aodbUniqueId": "20270102845337",
+        "Date": "02-01-2027",
+        "Flight": "EN 2317",
+        "Dest": "LUX",
         "AirlineCode": "EN",
         "terminalIdentifier": "2",
         "TerminalArea": "H",
@@ -2569,6 +2929,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "2",
         "TerminalArea": "H",
         "Gate": "I44"
+    },
+    {
+        "aodbUniqueId": "20270102845069",
+        "Date": "02-01-2027",
+        "Flight": "A3 802",
+        "Dest": "ATH",
+        "AirlineCode": "A3",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "K20"
     },
     {
         "aodbUniqueId": "20270102845704",
@@ -2659,6 +3029,16 @@ let MUC_Gate_Info_arr = `[
         "terminalIdentifier": "1",
         "TerminalArea": "B",
         "Gate": "Z50"
+    },
+    {
+        "aodbUniqueId": "20270102845119",
+        "Date": "02-01-2027",
+        "Flight": "VL 2471",
+        "Dest": "LHR",
+        "AirlineCode": "VL",
+        "terminalIdentifier": "2",
+        "TerminalArea": "H",
+        "Gate": "H34"
     },
     {
         "aodbUniqueId": "20270102845177",
